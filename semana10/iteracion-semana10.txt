@@ -1,0 +1,15 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+Las dos primeras tareas que desarrollaría son:
+- Tarea 1: Como ciudadano quiero reportar un daño en la vía con foto y ubicación GPS para alertar a la comunidad y a las autoridades.
+- Tarea 2: Como veedor comunitario quiero ver un mapa con todos los reportes activos para identificar las zonas con mayor deterioro vial.
+
+2. ¿Por qué son las más importantes?
+Son las más importantes porque constituyen el núcleo (o Producto Mínimo Viable) del proyecto. Sin la capacidad de reportar un problema con su ubicación y foto, no existirían datos en el sistema. Y sin un mapa para visualizar esos reportes, la información recolectada no se podría aprovechar ni organizar. Estas dos tareas juntas resuelven el problema principal de raíz; las notificaciones y los reportes estadísticos pueden esperar a una fase posterior.
+
+3. ¿Qué significa para ti que una tarea esté "terminada"?
+Para mí, significa que la funcionalidad no solo está escrita en código, sino que es completamente estable, utilizable por el usuario final y está integrada de forma segura en el proyecto. 
+
+Mi "Definición de Terminado" (Definition of Done) incluye los siguientes criterios:
+- El código funciona correctamente sin errores y cumple con lo solicitado en la historia de usuario.
+- Fue probada localmente en diferentes escenarios (por ejemplo, subiendo fotos reales y enviando coordenadas GPS válidas).
+- El código está limpio, documentado con comentarios simples y subido al repositorio en Git.

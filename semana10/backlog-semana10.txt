@@ -1,0 +1,7 @@
+1. Como ciudadano quiero reportar un daño en la vía con foto y ubicación GPS para alertar a la comunidad y a las autoridades.
+
+2. Como veedor comunitario quiero ver un mapa con todos los reportes activos para identificar las zonas con mayor deterioro vial.
+
+3. Como ciudadano quiero recibir una notificación automática en Telegram cuando el estado de mi reporte cambie para saber si ya está en proceso de solución.
+
+4. Como administrador del sistema quiero generar un reporte mensual con las estadísticas de daños solucionados para evaluar el impacto de la gestión pública.

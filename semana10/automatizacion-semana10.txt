@@ -1,0 +1,16 @@
+1. ¿Qué evento activa el flujo?
+El flujo en n8n se activará mediante un nodo de tipo "Webhook" (o un disparador de base de datos) cada vez que un ciudadano registre un nuevo reporte de daño vial en la aplicación.
+
+2. ¿Qué mensaje se enviaría a Telegram?
+El mensaje automático que se enviará al canal de Telegram de los veedores será:
+"¡Nuevo reporte recibido!
+- Tipo de daño: Hueco en la vía
+- Ubicación aproximada: [Coordenadas GPS o Dirección de referencia]
+- Estado: Pendiente de revisión
+Por favor, ingresa al panel de control para validar el reporte."
+
+3. ¿Qué información no debería enviarse por seguridad?
+Por seguridad y protección de datos, bajo ninguna circunstancia se deben enviar en el mensaje de Telegram:
+- Los datos personales del ciudadano que reportó (nombres completos, número de cédula, teléfono o correo electrónico).
+- Las credenciales de acceso, contraseñas o tokens del sistema.
+- Cualquier dato sensible que pueda vulnerar la privacidad de los usuarios de la plataforma.

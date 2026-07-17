@@ -1,0 +1,8 @@
+Las metodologías ágiles, la automatización y herramientas como Telegram son claves para la organización comunitaria porque
+transforman la participación ciudadana en un proceso dinámico, transparente y directo. Por un lado, el enfoque ágil nos permite 
+dividir problemas complejos, como el control de la infraestructura pública, en tareas pequeñas y priorizadas para entregar valor
+de forma rápida y constante. Por otro lado, la automatización elimina la carga operativa y los cuellos de botella manuales, 
+asegurando que cada reporte de la comunidad se registre e indexe sin demoras. Finalmente, integrar un canal de comunicación
+instantáneo y accesible como Telegram permite que los veedores y ciudadanos reciban alertas en tiempo real, facilitando la 
+transparencia del proceso y manteniendo a la comunidad conectada de manera segura. Esta combinación no solo optimiza la gestión 
+del proyecto, sino que también fomenta la confianza de la gente al ver que sus reportes generan acciones visibles de inmediato.
